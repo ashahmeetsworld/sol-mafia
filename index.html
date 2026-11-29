@@ -158,4 +158,19 @@ footer .legal .wm.ft{height:24px;width:auto;display:block}</style><style>html,bo
 <div style="grid-column:4/7"><h4>Sol Mafia</h4><ul><li>Collections</li><li>Letters</li><li>Stockists</li><li>About</li></ul></div>
 <div style="grid-column:7/10"><h4>Client care</h4><ul><li>Shipping</li><li>Returns</li><li>Sizing</li><li>Contact</li></ul></div>
 <div style="grid-column:10/13"><h4>Follow</h4><ul><li>Instagram</li><li>Pinterest</li><li>Spotify</li></ul></div>
-</div><div class="legal"><span>© 2026 Sol Mafia</span><svg width="16" height="16" viewBox="0 0 100 100" class="star"><path d="M50 0 C53 40 60 47 100 50 C60 53 53 60 50 100 C47 60 40 53 0 50 C40 47 47 40 50 0Z" fill="#c3141c"/></svg><span>Melbourne · Worldwide</span></div></footer></section></div><script>(function(){var r=document.getElementById("sm");function f(){r.style.zoom=document.documentElement.clientWidth/1440}f();addEventListener("resize",f)})();</script></body></html>
+</div><div class="legal"><span>© 2026 Sol Mafia</span><svg width="16" height="16" viewBox="0 0 100 100" class="star"><path d="M50 0 C53 40 60 47 100 50 C60 53 53 60 50 100 C47 60 40 53 0 50 C40 47 47 40 50 0Z" fill="#c3141c"/></svg><span>Melbourne · Worldwide</span></div></footer></section></div><script>(function(){var r=document.getElementById("sm");function f(){r.style.zoom=document.documentElement.clientWidth/1440}f();addEventListener("resize",f)})();</script><script>(function(){
+var ps=[].slice.call(document.querySelectorAll('svg.drip path'));if(!ps.length)return;
+var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var T=/([MHVLQAZ])([^MHVLQAZ]*)/g;
+var d=ps.map(function(p){var o=[],m,s=p.getAttribute('d');T.lastIndex=0;while(m=T.exec(s)){o.push([m[1],(m[2].trim()?m[2].trim().split(/[\s,]+/).map(Number):[])])}return o});
+function grow(o,k){return o.map(function(c){var t=c[0],a=c[1].slice(),i;
+ if(t=='L'||t=='Q'||t=='M'){for(i=1;i<a.length;i+=2)if(a[i]>18)a[i]=18+(a[i]-18)*k}
+ else if(t=='A'){if(a[6]>18)a[6]=18+(a[6]-18)*k}
+ return t+a.map(function(n){return Math.round(n*10)/10}).join(' ')}).join(' ')}
+var last=[];
+function f(){var h=innerHeight;ps.forEach(function(p,i){var r=p.ownerSVGElement.getBoundingClientRect();
+ var t=(h-r.top)/(h*.75);var k=still?1:Math.max(.12,Math.min(1.18,.12+t*1.06));k=Math.round(k*100)/100;
+ if(last[i]!==k){last[i]=k;p.setAttribute('d',grow(d[i],k))}})}
+var q=0;function tick(){if(!q){q=1;requestAnimationFrame(function(){q=0;f()})}}
+addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick);f();
+})();</script></body></html>
